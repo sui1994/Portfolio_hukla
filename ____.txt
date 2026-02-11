@@ -1,0 +1,83 @@
+http://www.hukla.co.jp/
+[ title ]
+家具メーカー日本フクラのトータルインテリア｜ソファ・ダイニング・ベッド・ラグ
+
+[ description ]
+美しいフォルム、使い心地のよさ。フクラでは高い品質をベースに心地よいくつろぎ・やすらぎのトータルインテリアをめざした家具づくりをしています。
+
+[ logo h1 ]
+HUKLA
+
+[ gnavi ] nav
+NEWS
+PRODUCTS
+ABOUT HUKLA
+MAINTENANCE
+SHOWROOM
+WEB CATALOG
+
+[ category ] ul li
+SOFA h2,a
+BED
+CHAIR
+TABLE
+CABINET
+RUG
+
+パターン1
+[ sub-menu ] ul li
+
+a
+
+HUKLA PREMIUM h2 href-"#" a
+フクラのコレクションの中でも、特殊技術によってつくられるモデルのみをラインナップした「フクラ プレミアム」のご紹介。p
+
+NEWS PRODUCTS h2 href-"#" a
+「くつろぎ」をテーマとしたフクラの新作。4モデルのご紹介。p
+
+FUNCTION & MATERIAL h2 href-"#" a
+心地よさを生み出す、独自のノウハウ、モデルの機能と特性をご紹介。p
+
+a
+
+パターン2
+
+[ sub-menu ] ulli
+
+
+li
+a(display block)
+
+HUKLA PREMIUM h2 href-"#"
+フクラのコレクションの中でも、特殊技術によってつくられるモデルのみをラインナップした「フクラ プレミアム」のご紹介。p
+
+NEWS PRODUCTS h2 href-"#"
+「くつろぎ」をテーマとしたフクラの新作。4モデルのご紹介。p
+
+FUNCTION & MATERIAL h2 href-"#"
+心地よさを生み出す、独自のノウハウ、モデルの機能と特性をご紹介。p
+
+a
+
+
+[ news ] h2
+
+ul
+
+NEWS h2
+2016.12.15ショールーム臨時休業のお知らせ（名古屋）li>a
+2016.12.15ショールーム臨時休業のお知らせ（福岡）li>a
+2016.12.15ショールーム臨時休業のお知らせ（大阪）li>a
+
+officel p a
+
+
+[ footer-navi ]
+a
+お問い合わせ
+会社概要
+採用情報
+プライバシーポリシー
+
+[ copyright ]
+Copyright (C) HUKLA Japan Inc. All Rights Reserved.
